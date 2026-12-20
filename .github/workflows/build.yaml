@@ -267,7 +267,7 @@ jobs:
     name: Build macOS .pkg for aarch64
     if: ${{ inputs.build-macos-arm }}
     needs: validate
-    runs-on: macos-14
+    runs-on: macos-15
     defaults:
       run:
         shell: bash
@@ -337,7 +337,7 @@ jobs:
     name: Build macOS .pkg for x86_64
     if: ${{ inputs.build-macos-x64 }}
     needs: validate
-    runs-on: macos-14
+    runs-on: macos-15
     defaults:
       run:
         shell: bash
